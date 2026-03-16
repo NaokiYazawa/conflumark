@@ -1,0 +1,52 @@
+{
+  "name": "conflumark",
+  "version": "1.0.0",
+  "description": "Export Confluence Cloud pages to Markdown",
+  "type": "module",
+  "bin": {
+    "conflumark": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "check": "biome check .",
+    "fix": "biome check --write .",
+    "knip": "knip",
+    "typecheck": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "confluence",
+    "markdown",
+    "export",
+    "converter",
+    "cli",
+    "atlassian"
+  ],
+  "author": "Naoki Yazawa",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NaokiYazawa/conflumark.git"
+  },
+  "homepage": "https://github.com/NaokiYazawa/conflumark#readme",
+  "bugs": {
+    "url": "https://github.com/NaokiYazawa/conflumark/issues"
+  },
+  "dependencies": {
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.6",
+    "@types/turndown": "^5.0.5",
+    "knip": "^5.86.0",
+    "tsdown": "^0.9.0",
+    "typescript": "^5.8.0"
+  }
+}
